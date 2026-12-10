@@ -1,0 +1,6 @@
+{
+  "name": "AttnLab — Machine Translation Attention Visualizer",
+  "description": "Interactive neural machine translation attention visualizer powered by a recurrent encoder-decoder Seq2Seq model with multi-head attention trained on a 12,500-pair parallel corpus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
